@@ -1,3 +1,4 @@
+```
 user: {
     user_id : ObjectId, // ObjectId("507f1f77bcf86cd799439011")
     email: String, // "example@gmail.com"
@@ -14,14 +15,18 @@ user: {
     group_keys: [ObjectId], // array of user's confirmed group_ids
     incoming_group_keys: [ObjectId] // array of groups that have invited this user
 }
+```
 
+```
 group: {
     group_id: ObjectId, // ObjectId("507f1f77bcf86cd799439011")
     name: String, // "Ski Team"
     member_keys: [ObjectId], // array of user_ids of this group's members
     message_keys: [ObjectId] // array of message_ids of this group's messages
 }
+```
 
+```
 zone: {
     zone_id: ObjectId,
     zone_name: String, // "10th"
@@ -30,3 +35,4 @@ zone: {
         coordinates: [[Number]] // [100.0, 0.0], [101.0, 0.0], [101.0, 1.0], [100.0, 1.0], [100.0, 0.0]
     }
 }
+```
